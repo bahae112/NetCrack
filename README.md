@@ -57,3 +57,29 @@ sudo python3 -m app.main
 sudo python3 -m app.lab_setup --mode wpa --interface wlan1 --internet-interface eth0
 sudo python3 -m app.attacks.wep_cracker
 sudo python3 -m app.attacks.wpa_cracker
+
+
+# VERSION 1.1 : AVEC LES Namespaces soon ...
+Architecture propose : 
+# Namespace AP : 
+- wlanAp
+- bridgeAp
+- hostapd
+- dnsmasq
+
+# Namespace Router :
+- router 
+- Routage 
+- NAT simule 
+
+# Namespace client :
+- wlanCLient
+- DHCP
+- Tests Reseaux 
+
+# Namespace Monitor :
+- Capture , Analyse , logs .
+
+# Technologies : https://www.stephane-robert.info/en/docs/linux/going-deeper/namespaces/
+- unshare : n'est pas persistent 
+- ip netns : persistent
