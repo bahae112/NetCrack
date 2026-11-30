@@ -4,7 +4,7 @@ import re
 import subprocess
 
 PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LABS_DIR = os.path.join(PROJECT_ROOT, "labs")
+LABS_DIR = os.path.join(PROJECT_ROOT, "lab")
 CAPTURES_DIR = os.path.join(PROJECT_ROOT, "captures")
 AIRSNITCH_DIR = os.environ.get(                          
     "AIRSNITCH_DIR",
